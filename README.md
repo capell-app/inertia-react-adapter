@@ -10,7 +10,7 @@ Content, image and title widgets each have a React component. Other widget types
 
 - **Price and availability:** Check current availability and price on the [Capell Marketplace listing](https://capell.app/marketplace/extensions/inertia-react-adapter).
 - **Licence:** Check the licence terms on the [Capell Marketplace listing](https://capell.app/marketplace/extensions/inertia-react-adapter).
-- **Requires:** `PHP ^8.4`, `capell-app/core ^1.0.79`, `capell-app/frontend ^1.0.79`, `capell-app/inertia ^1.0`, `spatie/laravel-package-tools ^1.14.1`.
+- **Requires:** `PHP ^8.4`, `capell-app/core ^1.0.87`, `capell-app/frontend ^1.0.79`, `capell-app/inertia ^1.0`, `spatie/laravel-package-tools ^1.14.1`.
 - **Install:** `composer require capell-app/inertia-react-adapter:@beta`.
 
 ## Quick Start
@@ -28,7 +28,7 @@ This extension works without configuration. There is nothing to set after instal
 
 ## Limits And Pitfalls
 
-- Install the required Capell packages at the versions in `composer.json`: `capell-app/core ^1.0.79`, `capell-app/frontend ^1.0.79`, `capell-app/inertia ^1.0`.
+- Install the required Capell packages at the versions in `composer.json`: `capell-app/core ^1.0.87`, `capell-app/frontend ^1.0.79`, `capell-app/inertia ^1.0`.
 - Keep public Blade and cached HTML free of authoring markers, model IDs, permissions, signed editor URLs, and lazy database queries.
 - Custom write integrations must preserve invalidation for `inertia-react` cache tags.
 
