@@ -11,11 +11,11 @@ Content, image and title widgets each have a React component. Other widget types
 - **Price and availability:** Check current availability and price on the [Capell Marketplace listing](https://capell.app/marketplace/extensions/inertia-react-adapter).
 - **Licence:** Check the licence terms on the [Capell Marketplace listing](https://capell.app/marketplace/extensions/inertia-react-adapter).
 - **Requires:** `PHP ^8.4`, `capell-app/core ^1.0.87`, `capell-app/frontend ^1.0.79`, `capell-app/inertia ^1.0`, `spatie/laravel-package-tools ^1.14.1`.
-- **Install:** `composer require capell-app/inertia-react-adapter:@beta`.
+- **Install:** Not on Packagist yet, so Composer cannot install it.
 
 ## Quick Start
 
-1. Install the package: `composer require capell-app/inertia-react-adapter:@beta`.
+1. Wait until the package is on Packagist. Composer cannot install it yet.
 2. Verify the package provider and manifest contributions are registered in the host app.
 
 ## For Developers
